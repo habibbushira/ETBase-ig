@@ -12,8 +12,8 @@
 This is an empty framework, to be used to create SMART Implementation Guides.
 
 CI Build: 
-* http://build.fhir.org/ig/{owner}/{repo}
-* http://{owner}.github.io/{repo}
+* http://build.fhir.org/ig/habibbushira/ETBase-ig
+* http://habibbushira.github.io/ETBase-ig
 
 
 Please see these [instructions](https://smart.who.int/ig-starter-kit/ig_setup.html#github-setup)
